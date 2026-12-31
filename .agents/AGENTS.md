@@ -16,3 +16,19 @@
 - **Defensive Runtime Architecture**:
   - All native event listeners (e.g., `Keyboard.addListener`), permissions requests, camera/gallery calls, and batch storage operations (`AsyncStorage.multiGet`) MUST be enclosed in `try / catch` blocks and guarded against empty arrays.
   - Root layouts (`app/_layout.tsx` and `app/(tabs)/_layout.tsx`) must never throw uncaught exceptions during mount.
+
+## App Overview & Recent Architecture Context
+- **Repository:** `https://github.com/swaroop999/Forge-antigravity`
+- **Local Path:** `C:\Users\swaro\Desktop\test`
+- **Tech Stack:** Expo SDK 54 (`~54.0.36`), React Native `0.81.5`, Expo Router `~6.0.24`, NativeWind `^4.2.1`, TypeScript, Lucide icons (`lucide-react-native`), Drizzle ORM + tRPC + Express + Supabase.
+- **FORGE AI Coach:**
+  - `app/(tabs)/ai-coach.tsx`: Main AI Coach chat interface (6th tab).
+  - `lib/services/gemini-service.ts`: Gemini API service layer.
+  - `app/settings.tsx`: API key management, usage tracking, and data export.
+  - Builds dynamic system prompts from user profile, phase/day, nutrition, and tab-specific quick prompts (Dashboard, Nutrition, Training, Skincare, Hair, Discipline).
+- **Recent UI/UX State:**
+  - Modular Dashboard with compact hero gradient progress ring, 2x2 vitals grid, full-width quote card, and Forge & Naval dual quote tracks.
+  - Lucide vector icons used app-wide; haptics disabled app-wide.
+  - Nutrition water card and animated bottle fill styled in natural water blue (`#0EA5E9`).
+  - Rest day moved from Wednesday to Sunday; posture demos plus priority durations, gaps, and schedules added.
+  - Smooth tab/screen transitions, sliding sub-tab pill, fluid button springs, and scroll overscroll polish.
